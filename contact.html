@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<header>
+  <nav class="nav-bar">
+    <div class="nav-container">
+    <a href="index.html" class="brand">Alexander Piñana</a>
+    <ul class="nav-links">
+      <li><a href="about.html">About</a></li>
+      <li><a href="hobbies.html">Hobbies and Interest</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="favorites.html">Favourites</a></li>
+      <li><a href="dreams.html">Dream and BucketList</a></li>
+      <li><a href="contact.html">Contacts</a></li>
+    </ul>
+    </div>
+  </nav>
+</header>
+
+<body class="cb">
+  <h1>Interested?</h1>
+  <p>Here's my Contact Info</p>
+  <div class="infocont">
+  <div class="eml">
+    <p>Email</p>
+    <p>0326-1516@lspu.edu.ph</p>
+  </div>
+  <div class="fb">
+    <p>Facebook</p>
+    <a>Alexander Piñana</a>
+  </div>
+  </div>
+  <div class="body">
+  <main class="contact-wrapper">
+    <form class="contact-form" action="#" method="post">
+      <h1>Contact</h1>
+      <p class="subtitle">Send a message.</p>
+
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required />
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="email@example.com" required />
+      </div>
+
+      <div class="form-group">
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" name="subject" placeholder="How can I help?" required />
+      </div>
+
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+      </div>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </main>
+  </div>
+</body>
+
+</html>
